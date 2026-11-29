@@ -1,0 +1,37 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "bdt-transit\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://tvirti24.ge/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/:service/index.html",
+      "destination": "/services/:service/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/google078d9e59c33dd1be.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ]
+}
